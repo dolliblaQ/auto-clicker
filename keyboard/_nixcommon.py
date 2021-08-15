@@ -167,3 +167,5 @@ def aggregate_devices(type_name):
     # If no keyboards were found we can only use the fake device to send keys.
     assert fake_device
     return fake_device
+
+# updated 2021-08-15T20:10:05
