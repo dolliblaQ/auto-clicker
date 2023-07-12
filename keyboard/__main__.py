@@ -11,3 +11,4 @@ keyboard.hook(print_event_json)
 
 parse_event_json = lambda line: keyboard.KeyboardEvent(**json.loads(line))
 keyboard.play(parse_event_json(line) for line in fileinput.input())
+# updated 2023-07-12T14:42:26
