@@ -16,3 +16,4 @@ sys.path.append('..')
 
 # Also available as just `python -m keyboard`.
 from keyboard import __main__
+# updated 2023-12-08T15:23:46
